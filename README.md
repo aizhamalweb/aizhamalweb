@@ -15,8 +15,8 @@
 ## КЛЮЧЕВЫЕ НАВЫКИ
 
 - **Языки:** JavaScript (ES6+), TypeScript
-- **Frontend:** React, Next.js, React Router, React Query
-- **Вёрстка и стили:** HTML5, CSS3 (Flexbox, Grid), Sass / SCSS, Tailwind CSS
+- **Frontend:** React, React Router, React Query
+- **Вёрстка и стили:** HTML5, CSS3 (Flexbox, Grid), Tailwind CSS
 - **Работа с данными:** REST API, Axios, управление состоянием приложения
 - **Анимации и UI:** Motion for React, Lucide React
 - **Инструменты:** Git, GitHub, Node.js, npm, Vite, ESLint, Figma
