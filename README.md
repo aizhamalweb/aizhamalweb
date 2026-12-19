@@ -4,8 +4,7 @@
 
 <img src="https://api.iconify.design/mdi/map-marker.svg?color=%232F5BEA" width="16" height="16" align="top" /> Бишкек, Кыргызстан · Удалённая работа, гибридный формат · Открыта к фриланс-проектам
 
-<img src="https://api.iconify.design/mdi/email.svg?color=%232F5BEA" width="16" height="16" align="top" /> [aizhamal2626@gmail.com](mailto:aizhamal2626@gmail.com) &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="16" height="16" align="top" /> [t.me/a_orozbekova](https://t.me/a_orozbekova) &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/000000" width="16" height="16" align="top" /></picture> [github.com/aizhamalweb](https://github.com/aizhamalweb)
-
+<img src="https://api.iconify.design/mdi/email.svg?color=%232F5BEA" width="16" height="16" align="top" /> [aizhamal2626@gmail.com](mailto:aizhamal2626@gmail.com) &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="16" height="16" align="top" /> [t.me/a_orozbekova](https://t.me/a_orozbekova) &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><<img src="https://api.iconify.design/mdi/web.svg?color=%232F5BEA" width="16" height="16" align="top" /> [my-portfolio-aizhamal1.vercel.app](https://my-portfolio-aizhamal1.vercel.app/)
 ---
 
 ## О СЕБЕ
